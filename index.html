@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alamgir Kabir Research Lab — Department of Physics, University of Dhaka. Computational materials science, DFT, machine learning, and quantum materials.">
+  <title>Home | Alamgir Kabir Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* ── Computational science keyword chips ── */
+    .toolkit-strip {
+      display: flex; flex-wrap: wrap; gap: 0.5rem;
+      margin-top: 1.75rem; align-items: center;
+    }
+    .toolkit-label {
+      font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+      letter-spacing: 0.07em; color: var(--text-light); margin-right: 0.25rem;
+    }
+    .toolkit-chip {
+      background: var(--bg-alt); border: 1px solid var(--border);
+      padding: 0.25rem 0.8rem; border-radius: 20px;
+      font-size: 0.82rem; color: var(--text-muted); font-weight: 500;
+      transition: all var(--transition);
+    }
+    .toolkit-chip:hover { background: var(--accent-light); border-color: var(--accent); color: var(--secondary); }
+
+    /* ── Hero keyword badges ── */
+    .hero-keywords {
+      display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 1.5rem;
+    }
+    .hero-kw {
+      background: rgba(255,255,255,0.10); color: rgba(255,255,255,0.85);
+      padding: 0.22rem 0.75rem; border-radius: 20px;
+      font-size: 0.78rem; font-weight: 500; letter-spacing: 0.03em;
+      border: 1px solid rgba(255,255,255,0.18);
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a class="nav-brand" href="index.html">
+      <img src="images/Lab_logo.png" alt="Lab Logo" class="nav-logo">
+      <div class="nav-brand-text">
+        <span class="brand-main">Alamgir Kabir</span>
+        <span class="brand-sub">Research Lab</span>
+      </div>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="people.html">People</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="join.html">Join Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <!-- Crystal-lattice / neural-network canvas background -->
+  <canvas id="heroCanvas" style="position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:0.45;"></canvas>
+
+  <div class="container">
+    <div class="hero-content">
+      <span class="hero-label"><i class="fas fa-atom"></i> &nbsp;Department of Physics &middot; University of Dhaka</span>
+
+      <!-- Keyword badges — computational science theme -->
+      <div class="hero-keywords">
+        <span class="hero-kw"><i class="fas fa-crystal-ball" style="font-size:0.7rem;"></i> Crystal Structures</span>
+        <span class="hero-kw"><i class="fas fa-brain" style="font-size:0.7rem;"></i> Machine Learning</span>
+        <span class="hero-kw">Neural Networks</span>
+        <span class="hero-kw">DFT Simulations</span>
+        <span class="hero-kw">Quantum Materials</span>
+        <span class="hero-kw">High-Throughput Screening</span>
+      </div>
+
+      <h1>Transforming Materials<br>Research with <span>Computation</span></h1>
+      <p class="hero-tagline">
+        We leverage computational physics, machine learning, and data-driven modeling to accelerate the discovery and design of advanced materials. Our research integrates DFT simulations, AI, and high-throughput screening to solve challenges in energy, electronics, and functional materials.
+      </p>
+      <div class="hero-actions">
+        <a href="research.html" class="btn btn-primary"><i class="fas fa-microscope"></i> Our Research</a>
+        <a href="publications.html" class="btn btn-outline"><i class="fas fa-book-open"></i> Publications</a>
+        <a href="join.html" class="btn btn-outline"><i class="fas fa-user-plus"></i> Join Us</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">50+</span>
+          <span class="stat-label">Publications</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">15</span>
+          <span class="stat-label">Lab Members</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">20+</span>
+          <span class="stat-label">Active Projects</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">2014</span>
+          <span class="stat-label">Est. Year</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="grid-2" style="align-items:center; gap:3.5rem;">
+      <div class="fade-in">
+        <span class="research-label">About the Lab</span>
+        <h2 style="margin-bottom:1rem;">Computational Design of<br>Quantum &amp; Functional Materials</h2>
+        <p style="color:var(--text-muted);">
+          The research group of Professor Alamgir Kabir focuses on the computational design and understanding of quantum and functional materials using first-principles methods based on Density Functional Theory (DFT). Our work explores the electronic, magnetic, optical, and structural properties of advanced materials for applications in energy, electronics, and next-generation technologies.
+        </p>
+        <p style="color:var(--text-muted);">
+          We are expanding our research toward AI-driven and high-throughput materials screening by integrating machine learning, data science, and automated computational workflows with traditional physics-based simulations. Our mission is to accelerate materials discovery while fostering innovation, collaboration, and rigorous scientific research in computational materials science.
+        </p>
+
+        <!-- Computational toolkit chips -->
+        <div class="toolkit-strip">
+          <span class="toolkit-label">Tools:</span>
+          <span class="toolkit-chip">VASP</span>
+          <span class="toolkit-chip">Quantum ESPRESSO</span>
+          <span class="toolkit-chip">VESTA</span>
+          <span class="toolkit-chip">Python</span>
+          <span class="toolkit-chip">DFT</span>
+          <span class="toolkit-chip">DMFT</span>
+          <span class="toolkit-chip">Machine Learning</span>
+          <span class="toolkit-chip">HPC</span>
+        </div>
+
+        <a href="people.html" class="btn btn-secondary" style="margin-top:1.5rem;"><i class="fas fa-users"></i> Meet the Team</a>
+      </div>
+
+      <!-- Themed decorative panel — crystal lattice SVG -->
+      <div class="fade-in" style="position:relative;">
+        <div style="background:linear-gradient(135deg,var(--primary) 0%,#1a3a6c 100%);border-radius:var(--radius-lg);padding:2.5rem;overflow:hidden;min-height:280px;display:flex;align-items:center;justify-content:center;">
+          <!-- Decorative SVG lattice -->
+          <svg width="280" height="220" viewBox="0 0 280 220" fill="none" style="opacity:0.55;" xmlns="http://www.w3.org/2000/svg">
+            <!-- Horizontal bonds -->
+            <line x1="40" y1="40"  x2="100" y2="40"  stroke="#64b5f6" stroke-width="1.2"/>
+            <line x1="100" y1="40" x2="160" y2="40"  stroke="#64b5f6" stroke-width="1.2"/>
+            <line x1="160" y1="40" x2="220" y2="40"  stroke="#64b5f6" stroke-width="1.2"/>
+            <line x1="40"  y1="110" x2="100" y2="110" stroke="#64b5f6" stroke-width="1.2"/>
+            <line x1="100" y1="110" x2="160" y2="110" stroke="#64b5f6" stroke-width="1.2"/>
+            <line x1="160" y1="110" x2="220" y2="110" stroke="#64b5f6" stroke-width="1.2"/>
+            <line x1="40"  y1="180" x2="100" y2="180" stroke="#64b5f6" stroke-width="1.2"/>
+            <line x1="100" y1="180" x2="160" y2="180" stroke="#64b5f6" stroke-width="1.2"/>
+            <line x1="160" y1="180" x2="220" y2="180" stroke="#64b5f6" stroke-width="1.2"/>
+            <!-- Vertical bonds -->
+            <line x1="40"  y1="40"  x2="40"  y2="110" stroke="#64b5f6" stroke-width="1.2"/>
+            <line x1="40"  y1="110" x2="40"  y2="180" stroke="#64b5f6" stroke-width="1.2"/>
+            <line x1="100" y1="40"  x2="100" y2="110" stroke="#64b5f6" stroke-width="1.2"/>
+            <line x1="100" y1="110" x2="100" y2="180" stroke="#64b5f6" stroke-width="1.2"/>
+            <line x1="160" y1="40"  x2="160" y2="110" stroke="#64b5f6" stroke-width="1.2"/>
+            <line x1="160" y1="110" x2="160" y2="180" stroke="#64b5f6" stroke-width="1.2"/>
+            <line x1="220" y1="40"  x2="220" y2="110" stroke="#64b5f6" stroke-width="1.2"/>
+            <line x1="220" y1="110" x2="220" y2="180" stroke="#64b5f6" stroke-width="1.2"/>
+            <!-- Diagonal bonds (neural net feel) -->
+            <line x1="40" y1="40"   x2="160" y2="110" stroke="#90caf9" stroke-width="0.7" stroke-dasharray="4 3"/>
+            <line x1="100" y1="40"  x2="220" y2="110" stroke="#90caf9" stroke-width="0.7" stroke-dasharray="4 3"/>
+            <line x1="40" y1="110"  x2="160" y2="180" stroke="#90caf9" stroke-width="0.7" stroke-dasharray="4 3"/>
+            <line x1="100" y1="110" x2="220" y2="180" stroke="#90caf9" stroke-width="0.7" stroke-dasharray="4 3"/>
+            <!-- Atoms (large nodes) -->
+            <circle cx="40"  cy="40"  r="7" fill="#42a5f5" opacity="0.9"/>
+            <circle cx="100" cy="40"  r="5" fill="#90caf9" opacity="0.9"/>
+            <circle cx="160" cy="40"  r="7" fill="#42a5f5" opacity="0.9"/>
+            <circle cx="220" cy="40"  r="5" fill="#90caf9" opacity="0.9"/>
+            <circle cx="40"  cy="110" r="5" fill="#90caf9" opacity="0.9"/>
+            <circle cx="100" cy="110" r="8" fill="#1565c0" opacity="0.95"/>
+            <circle cx="160" cy="110" r="5" fill="#90caf9" opacity="0.9"/>
+            <circle cx="220" cy="110" r="7" fill="#42a5f5" opacity="0.9"/>
+            <circle cx="40"  cy="180" r="7" fill="#42a5f5" opacity="0.9"/>
+            <circle cx="100" cy="180" r="5" fill="#90caf9" opacity="0.9"/>
+            <circle cx="160" cy="180" r="7" fill="#42a5f5" opacity="0.9"/>
+            <circle cx="220" cy="180" r="5" fill="#90caf9" opacity="0.9"/>
+          </svg>
+          <!-- Labels -->
+          <div style="position:absolute;top:1.25rem;left:1.5rem;font-size:0.75rem;font-weight:600;color:rgba(255,255,255,0.6);text-transform:uppercase;letter-spacing:0.08em;">Crystal Lattice &amp; Neural Network</div>
+          <div style="position:absolute;bottom:1.25rem;right:1.5rem;font-size:0.75rem;color:rgba(255,255,255,0.45);">Computational Materials Science</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH HIGHLIGHTS -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Research Areas</h2>
+      <p class="section-subtitle">We work across multiple interconnected domains in computational materials science and condensed matter physics.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card fade-in">
+        <div class="card-icon"><i class="fas fa-solar-panel"></i></div>
+        <h3 class="card-title">Renewable Energy Materials</h3>
+        <p class="card-text">Computational investigations of perovskites, photocatalysts, and semiconductor systems for solar energy conversion and sustainable technologies using DFT-based simulations.</p>
+        <a href="research.html" style="font-size:0.88rem;font-weight:600;margin-top:0.75rem;display:inline-block;">Learn more &rarr;</a>
+      </div>
+      <div class="card fade-in">
+        <div class="card-icon"><i class="fas fa-atom"></i></div>
+        <h3 class="card-title">Quantum &amp; Superconducting Materials</h3>
+        <p class="card-text">First-principles exploration of structural, electronic, and magnetic properties of quantum and superconducting materials, aiming to understand fundamental quantum phenomena.</p>
+        <a href="research.html" style="font-size:0.88rem;font-weight:600;margin-top:0.75rem;display:inline-block;">Learn more &rarr;</a>
+      </div>
+      <div class="card fade-in">
+        <div class="card-icon"><i class="fas fa-brain"></i></div>
+        <h3 class="card-title">AI-Driven Materials Screening</h3>
+        <p class="card-text">Machine learning and high-throughput computational workflows for rapid and cost-effective materials discovery, combining artificial intelligence with physics-based simulations.</p>
+        <a href="research.html" style="font-size:0.88rem;font-weight:600;margin-top:0.75rem;display:inline-block;">Learn more &rarr;</a>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:2.5rem;">
+      <a href="research.html" class="btn btn-secondary"><i class="fas fa-arrow-right"></i> View All Research</a>
+    </div>
+  </div>
+</section>
+
+<!-- RECENT PUBLICATIONS -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Recent Publications</h2>
+      <p class="section-subtitle">Selected recent work from the lab.</p>
+    </div>
+
+    <div class="pub-entry fade-in">
+      <div class="pub-title"><a href="https://doi.org/10.1016/j.rinp.2026.108615" target="_blank">Exploring half-metallicity and high-temperature optoelectronic potential of FrTiX<sub>3</sub> (X = Cl, Br, I) compounds: A first-principles study</a></div>
+      <div class="pub-authors">S. Sutradhar, S. Barua, <span class="pi-name">A. Kabir</span></div>
+      <div class="pub-venue"><em>Results in Physics</em>, Vol. 83, 2026.</div>
+      <div class="pub-links">
+        <a href="https://doi.org/10.1016/j.rinp.2026.108615" target="_blank" class="pub-badge badge-doi"><i class="fas fa-link"></i> DOI</a>
+      </div>
+    </div>
+
+    <div class="pub-entry fade-in">
+      <div class="pub-title"><a href="https://doi.org/10.1021/acsomega.5c11440" target="_blank">Stability Analysis and Optoelectronic Properties of Mg<sub>3</sub>ZBr<sub>3</sub> (Z = As, Sb, Bi) Perovskites for Evaluating the Performance in PIN Photodiodes</a></div>
+      <div class="pub-authors">Md. Mohiuddin, M. M. Hasan, <span class="pi-name">A. Kabir</span></div>
+      <div class="pub-venue"><em>ACS Omega</em>, Vol. 11, No. 7, 2026.</div>
+      <div class="pub-links">
+        <a href="https://doi.org/10.1021/acsomega.5c11440" target="_blank" class="pub-badge badge-doi"><i class="fas fa-link"></i> DOI</a>
+      </div>
+    </div>
+
+    <div class="pub-entry fade-in">
+      <div class="pub-title"><a href="https://doi.org/10.1016/j.molliq.2025.129214" target="_blank">Temperature dependent entropy of liquid noble metals: Theory supported by MD and AIMD simulations</a></div>
+      <div class="pub-authors">J. Hasan, A. Das, R. C. Ghosh, <span class="pi-name">A. Kabir</span></div>
+      <div class="pub-venue"><em>Journal of Molecular Liquids</em>, Vol. 444, 2026.</div>
+      <div class="pub-links">
+        <a href="https://doi.org/10.1016/j.molliq.2025.129214" target="_blank" class="pub-badge badge-doi"><i class="fas fa-link"></i> DOI</a>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:2.5rem;">
+      <a href="publications.html" class="btn btn-secondary"><i class="fas fa-book"></i> All Publications (50+)</a>
+    </div>
+  </div>
+</section>
+
+<!-- JOIN CTA -->
+<section class="section" style="background:linear-gradient(135deg,var(--primary) 0%,var(--primary-light) 100%);padding:4rem 0;">
+  <div class="container" style="text-align:center;">
+    <h2 style="color:#fff;margin-bottom:1rem;">Interested in Joining the Lab?</h2>
+    <p style="color:rgba(255,255,255,0.75);max-width:580px;margin:0 auto 2rem;">We are always looking for motivated Master's students and undergraduate researchers passionate about computational materials science, DFT, and AI-driven discovery.</p>
+    <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+      <a href="join.html" class="btn btn-primary"><i class="fas fa-envelope"></i> Open Positions</a>
+      <a href="contact.html" class="btn btn-outline"><i class="fas fa-location-dot"></i> Contact Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>Alamgir Kabir Lab</h3>
+        <p>Department of Physics<br>University of Dhaka<br>Dhaka, Bangladesh</p>
+        <div class="footer-social">
+          <a href="https://scholar.google.com/citations?user=oNLurbEAAAAJ&hl=en" target="_blank" class="social-icon" title="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
+          <a href="https://www.researchgate.net/profile/Alamgir-Kabir-7" target="_blank" class="social-icon" title="ResearchGate"><i class="fab fa-researchgate"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="people.html">People</a></li>
+          <li><a href="publications.html">Publications</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>More</h4>
+        <ul>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="join.html">Join Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:alamgir.kabir@du.ac.bd">alamgir.kabir@du.ac.bd</a></li>
+          <li><a href="contact.html">Room 512, Khandekar Bhaban</a></li>
+          <li><a href="contact.html">University of Dhaka</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-bottom">
+      <p>&copy; 2026 Alamgir Kabir Lab. All rights reserved.</p>
+      <p>Hosted on <a href="https://pages.github.com">GitHub Pages</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

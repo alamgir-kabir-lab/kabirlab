@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Photo gallery from Alamgir Kabir Lab — conferences, events, and research group.">
+  <title>Gallery | Alamgir Kabir Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .gallery-item { position: relative; cursor: pointer; }
+    .gallery-item img {
+      width: 100%; height: 100%; object-fit: cover;
+      border-radius: var(--radius); transition: transform 0.3s ease;
+      display: block;
+    }
+    .gallery-item:hover img { transform: scale(1.03); }
+    .gallery-caption {
+      position: absolute; bottom: 0; left: 0; right: 0;
+      background: linear-gradient(transparent, rgba(0,0,0,0.72));
+      color: #fff; padding: 1rem 0.85rem 0.75rem;
+      font-size: 0.8rem; line-height: 1.4;
+      border-radius: 0 0 var(--radius) var(--radius);
+      opacity: 0; transition: opacity 0.25s ease;
+    }
+    .gallery-item:hover .gallery-caption { opacity: 1; }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a class="nav-brand" href="index.html">
+      <img src="images/Lab_logo.png" alt="Lab Logo" class="nav-logo">
+      <div class="nav-brand-text">
+        <span class="brand-main">Alamgir Kabir</span>
+        <span class="brand-sub">Research Lab</span>
+      </div>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="people.html">People</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="join.html">Join Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<header class="page-header">
+  <h1>Gallery</h1>
+  <p>Photos from conferences, events, and the research group.</p>
+</header>
+
+<section class="section">
+  <div class="container">
+
+    <!-- Filter -->
+    <div class="gallery-filter fade-in">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="conferences">Conferences</button>
+      <button class="filter-btn" data-category="events">Events</button>
+      <button class="filter-btn" data-category="lab">Research Group</button>
+    </div>
+
+    <!-- Grid -->
+    <div class="gallery-grid fade-in">
+
+      <div class="gallery-item" data-category="conferences" style="overflow:hidden;border-radius:var(--radius);">
+        <img src="images/gallery-01.jpeg" alt="Professor Kabir presenting at International Conference on Physics 2024">
+        <div class="gallery-caption">Professor Kabir presenting his research at the International Conference on Physics 2024</div>
+      </div>
+
+      <div class="gallery-item" data-category="conferences" style="overflow:hidden;border-radius:var(--radius);">
+        <img src="images/gallery-02.jpeg" alt="Professor Kabir receiving award at International Conference on Physics 2024">
+        <div class="gallery-caption">Professor Kabir receiving the award for research presentation at the International Conference on Physics 2024</div>
+      </div>
+
+      <div class="gallery-item" data-category="events" style="overflow:hidden;border-radius:var(--radius);">
+        <img src="images/gallery-03.jpeg" alt="Professor Kabir giving speech on the life of Amal Kumar Roy at BUET">
+        <div class="gallery-caption">Professor Kabir giving a speech on the Life of Amal Kumar Roy at BUET</div>
+      </div>
+
+      <div class="gallery-item" data-category="lab" style="overflow:hidden;border-radius:var(--radius);">
+        <img src="images/gallery-04.jpeg" alt="Professor Kabir and his PhD supervisor with lab group members">
+        <div class="gallery-caption">Professor Kabir and his PhD supervisor with some of the lab group members</div>
+      </div>
+
+      <div class="gallery-item" data-category="events" style="overflow:hidden;border-radius:var(--radius);">
+        <img src="images/gallery-05.jpeg" alt="Research group members at CCBES-2024">
+        <div class="gallery-caption">Research group members at CCBES-2024</div>
+      </div>
+
+      <div class="gallery-item" data-category="events" style="overflow:hidden;border-radius:var(--radius);">
+        <img src="images/gallery-06.jpeg" alt="Research group members at CCBES-2024">
+        <div class="gallery-caption">Research group members at CCBES-2024</div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>Alamgir Kabir Lab</h3>
+        <p>Department of Physics<br>University of Dhaka<br>Dhaka, Bangladesh</p>
+        <div class="footer-social">
+          <a href="https://scholar.google.com/citations?user=oNLurbEAAAAJ&hl=en" target="_blank" class="social-icon"><i class="fas fa-graduation-cap"></i></a>
+          <a href="https://www.researchgate.net/profile/Alamgir-Kabir-7" target="_blank" class="social-icon"><i class="fab fa-researchgate"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="people.html">People</a></li>
+          <li><a href="publications.html">Publications</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>More</h4>
+        <ul>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="join.html">Join Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:alamgir.kabir@du.ac.bd">alamgir.kabir@du.ac.bd</a></li>
+          <li><a href="contact.html">Room 512, Khandekar Bhaban</a></li>
+          <li><a href="contact.html">University of Dhaka</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-bottom">
+      <p>&copy; 2026 Alamgir Kabir Lab. All rights reserved.</p>
+      <p>Hosted on <a href="https://pages.github.com">GitHub Pages</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
